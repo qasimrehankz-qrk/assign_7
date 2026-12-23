@@ -1,1 +1,1 @@
-Project title: Git Branching Lab
+Project title: Main Branch Version
