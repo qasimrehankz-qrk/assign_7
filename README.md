@@ -1,1 +1,1 @@
-Project title: Main Branch Version
+Project title: Git Branching Lab - Merged Version
